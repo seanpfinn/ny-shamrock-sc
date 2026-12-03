@@ -70,6 +70,6 @@ The roll of honor becomes **"Every season, one square"**: one square per season 
 
 ## Social preview & metadata
 
-Live: {{URL}}
+Live: https://ny-shamrock-sc.vercel.app
 
 `og:url` and the canonical point at the deploy URL until launch, so Facebook and LinkedIn show this preview instead of re-scraping the old site. **At launch, find-and-replace the deploy URL with the real domain** in `index.html`, then run it through the Facebook Sharing Debugger.
